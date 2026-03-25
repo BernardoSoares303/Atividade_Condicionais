@@ -1,0 +1,14 @@
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.AssemblyInfoInputs.cache
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.AssemblyInfo.cs
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.csproj.CoreCompileInputs.cache
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\bin\Debug\net9.0\Atividade_Condicionais.exe
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\bin\Debug\net9.0\Atividade_Condicionais.deps.json
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\bin\Debug\net9.0\Atividade_Condicionais.runtimeconfig.json
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\bin\Debug\net9.0\Atividade_Condicionais.dll
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\bin\Debug\net9.0\Atividade_Condicionais.pdb
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.dll
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\refint\Atividade_Condicionais.dll
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.pdb
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\Atividade_Condicionais.genruntimeconfig.cache
+C:\Users\1663209\Documents\bernardp\25_03\Atividade_Condicionais\obj\Debug\net9.0\ref\Atividade_Condicionais.dll
